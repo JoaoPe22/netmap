@@ -1,0 +1,12 @@
+packages:
+  - 'apps/*'
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+overrides:
+  'fast-uri@3': '^3.1.8'
+  'fast-uri@4': '^4.1.5'
+  'ip-address': '^10.7.1'
+  'sharp': '^0.35.5'
+  'source-map-js': '^1.2.2'

@@ -1,0 +1,50 @@
+{
+  "name": "@netmap/api",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./schema": "./src/database/schema/index.ts",
+    "./netmap": "./src/netmap.ts"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && tsup",
+    "dev": "tsx watch --env-file=.env src/http/server.ts",
+    "start": "node --env-file=.env dist/http/server.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "tsx --env-file=.env src/database/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "9.39.4",
+    "@types/node": "24.19.1",
+    "drizzle-kit": "0.31.11",
+    "eslint": "9.39.4",
+    "eslint-plugin-import": "2.31.0",
+    "eslint-plugin-simple-import-sort": "12.1.1",
+    "globals": "17.4.0",
+    "neostandard": "0.13.0",
+    "prettier": "3.9.9",
+    "tsup": "8.5.1",
+    "tsx": "4.23.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.65.0"
+  },
+  "dependencies": {
+    "@fastify/cors": "11.3.0",
+    "@fastify/helmet": "13.1.1",
+    "@fastify/rate-limit": "11.2.0",
+    "better-auth": "1.7.7",
+    "drizzle-orm": "0.45.3",
+    "fastify": "5.12.5",
+    "fastify-type-provider-zod": "6.1.0",
+    "postgres": "3.4.9",
+    "zod": "4.5.4"
+  }
+}
